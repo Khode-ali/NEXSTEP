@@ -1,0 +1,9 @@
+-- Development-only seed. NEVER run against production.
+-- The app's built-in demo loader (Settings -> Load demo data) is the
+-- supported way to get DEMO-badged sample data per user in local mode.
+-- This file exists so hosted Supabase dev projects can mirror that shape:
+-- create a user via Supabase Auth first, then replace the UUID below.
+--
+-- insert into public.profiles (id, name, email, onboarded)
+-- values ('00000000-0000-0000-0000-000000000000', 'Demo User', 'demo@example.com', true)
+-- on conflict (id) do nothing;
